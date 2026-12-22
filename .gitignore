@@ -5,6 +5,9 @@
 #   Discussion_Slides/Group10_EDA_Slides.pdf  graded slides, 15 pts
 #   Discussion_Slides/Group10_EDA_Slides.pptx the same slides as an editable deck
 #   Group10_EDA_Bonus_Code/                   bonus option 3, the interactive dashboard
+#   notebooks/Group10_Clustering_Code.ipynb   Deliverable 2 notebook, 5 pts
+#   Report/Group10_Clustering_Report.html     Deliverable 2 report, source of the PDF
+#   Report/Group10_Clustering_Report.pdf      Deliverable 2 report, 55 pts
 #   notebooks/acdc_dataset.csv                original dataset, next to the notebook
 #   requirements.txt                          pinned environment, pip route
 #   environment.yml                           the same pins as a conda environment
@@ -40,9 +43,14 @@ References/
 # Built MkDocs site
 site/
 
-# Nothing else may contain a PDF; the submission report page is the exception
+# No other PDF is tracked; the submitted slides and report are the exceptions
 *.pdf
 !Discussion_Slides/Group10_EDA_Slides.pdf
+!Report/Group10_Clustering_Report.pdf
+
+# Personal study notebooks, not part of any deliverable
+notebooks/Group10_EDA_Code Diogo.ipynb
+notebooks/Personal_exploration.ipynb
 
 # OS noise
 .DS_Store

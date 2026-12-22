@@ -1,22 +1,28 @@
-# ACDC Member Segmentation: Exploratory Data Analysis
+# ACDC Member Segmentation
 
-Data Mining, NOVA IMS, 2026-27. Group 10, Delivery 1.
+Data Mining, NOVA IMS, 2026-27. Group 10.
 
 ## Summary
 
-Amazing Creative Desk Coworking (ACDC) wants to segment its members. This deliverable covers the exploratory stage, following CRISP-DM: we audit and clean the membership data (15,465 rows and 31 columns, 14,840 members after cleaning), explore it, build features and propose the groups to test in Deliverable 2. No clustering model is trained here.
+Amazing Creative Desk Coworking (ACDC) wants to segment its members. The project follows CRISP-DM and has two code deliverables.
+
+**Deliverable 1, exploratory analysis (submitted, tag `entrega-1`):** we audit and clean the membership data (15,465 rows and 31 columns, 14,840 members after cleaning), explore it, build features and propose the groups to test in Deliverable 2. No clustering model is trained in this stage.
+
+**Deliverable 2, clustering (in progress):** we segment the members from several perspectives and merge the results into a final segmentation.
 
 ## What is in this repository
 
 | Path | Content |
 |---|---|
-| `notebooks/Group10_EDA_Code.ipynb` | The analysis, with all cells executed |
+| `notebooks/Group10_EDA_Code.ipynb` | Deliverable 1: the exploratory analysis, with all cells executed |
+| `notebooks/Group10_Clustering_Code.ipynb` | Deliverable 2: the clustering analysis (in progress) |
+| `Report/Group10_Clustering_Report.html` | Deliverable 2: source of the report, from which the PDF is generated (in progress) |
 | `notebooks/acdc_dataset.csv` | The original dataset from Moodle, separated by `;` |
-| `Discussion_Slides/Group10_EDA_Slides.pdf` | Discussion slides (`.pptx` version in the same folder) |
+| `Discussion_Slides/Group10_EDA_Slides.pdf` | Deliverable 1: discussion slides (`.pptx` version in the same folder) |
 | `Group10_EDA_Bonus_Code/` | Bonus: interactive dashboard, with its own README and requirements |
 | `requirements.txt`, `environment.yml` | The notebook environment, for pip and for conda |
 
-The notebook has six sections:
+The EDA notebook has six sections:
 
 1. Business Understanding
 2. Data Understanding: raw data audit
@@ -25,7 +31,7 @@ The notebook has six sections:
 5. Data Preparation: engineered features
 6. Towards Modelling
 
-## How to run the notebook
+## How to run the notebooks
 
 Clone the repository:
 
@@ -59,7 +65,9 @@ pip install -r requirements.txt
 jupyter notebook notebooks/Group10_EDA_Code.ipynb
 ```
 
-**Data file:** the notebook reads `acdc_dataset.csv` from its own folder. The repository already has it there. If you only downloaded the `.ipynb`, put the original `;`-separated CSV in the same folder, with that name.
+The commands above open the EDA notebook. For Deliverable 2, open `notebooks/Group10_Clustering_Code.ipynb` in the same environment.
+
+**Data file:** the EDA notebook reads `acdc_dataset.csv` from its own folder. The repository already has it there. If you only downloaded the `.ipynb`, put the original `;`-separated CSV in the same folder, with that name.
 
 ## Bonus dashboard
 
@@ -71,7 +79,7 @@ To run it locally, follow `Group10_EDA_Bonus_Code/README.md`.
 
 Diogo Gaspar, Gustavo Carvalho and Mohamed Triki.
 
-## AI usage statement
+## AI usage statement (Deliverable 1)
 
 **Diogo** used Claude Code, connected to Deepnote through MCP, to brainstorm directions to explore, to investigate data problems in more depth and test conclusions against the data, and to write code to our specification, including reviewing and consolidating the group's earlier code into the final notebook. It was also used to understand each other's code, to organise our reasoning and conclusions into concise Markdown, to produce the slides from a plan the group had defined, and for version control and the READMEs.
 
