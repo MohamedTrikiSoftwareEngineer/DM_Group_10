@@ -16,7 +16,6 @@ Amazing Creative Desk Coworking (ACDC) wants to segment its members. The project
 |---|---|
 | `notebooks/Group10_EDA_Code.ipynb` | Deliverable 1: the exploratory analysis, with all cells executed |
 | `notebooks/Group10_Clustering_Code.ipynb` | Deliverable 2: the clustering analysis (in progress) |
-| `Report/Group10_Clustering_Report.html` | Deliverable 2: source of the report, from which the PDF is generated (in progress) |
 | `notebooks/acdc_dataset.csv` | The original dataset from Moodle, separated by `;` |
 | `Discussion_Slides/Group10_EDA_Slides.pdf` | Deliverable 1: discussion slides (`.pptx` version in the same folder) |
 | `Group10_EDA_Bonus_Code/` | Bonus: interactive dashboard, with its own README and requirements |
