@@ -39,9 +39,9 @@ git clone https://github.com/MohamedTrikiSoftwareEngineer/DM_Group_10.git
 cd DM_Group_10
 ```
 
-Then create the environment with **one** of the two options below. Both use **Python 3.11** and install the same package versions.
+Then create the environment with **one** of the two options below. Both use **Python 3.14** and install the same package versions.
 
-**Option 1: conda** (installs Python 3.11 for you)
+**Option 1: conda** (installs Python 3.14 for you)
 
 ```bash
 conda env create -f environment.yml
@@ -49,15 +49,15 @@ conda activate dt_mining
 jupyter notebook notebooks/Group10_EDA_Code.ipynb
 ```
 
-**Option 2: pip** (needs Python 3.11 already installed)
+**Option 2: pip** (needs Python 3.14 already installed)
 
 ```bash
 # Windows
-py -3.11 -m venv dt_mining
+py -3.14 -m venv dt_mining
 dt_mining\Scripts\activate
 
 # macOS / Linux
-python3.11 -m venv dt_mining
+python3.14 -m venv dt_mining
 source dt_mining/bin/activate
 
 pip install -r requirements.txt
