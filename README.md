@@ -1,4 +1,4 @@
-# ACDC Member Segmentation
+# ACDC member segmentation
 
 Data Mining, NOVA IMS, 2026-27. Group 10.
 
@@ -6,19 +6,21 @@ Data Mining, NOVA IMS, 2026-27. Group 10.
 
 Amazing Creative Desk Coworking (ACDC) wants to segment its members. The project follows CRISP-DM and has two code deliverables.
 
-**Deliverable 1, exploratory analysis (submitted, tag `entrega-1`):** we audit and clean the membership data (15,465 rows and 31 columns, 14,840 members after cleaning), explore it, build features and propose the groups to test in Deliverable 2. No clustering model is trained in this stage.
+**Deliverable 1, exploratory analysis (submitted, tag `entrega-1`):** we audit and clean the membership data (15,465 rows and 31 columns; 14,840 members after cleaning in the submitted version, 14,641 in the corrected version), explore it, build features and propose the groups to test in Deliverable 2. No clustering model is trained in this stage.
 
-**Deliverable 2, clustering (in progress):** we segment the members from several perspectives and merge the results into a final segmentation.
+**Deliverable 2, clustering:** we segment the members from several perspectives and merge the results into a final segmentation.
 
 ## What is in this repository
 
 | Path | Content |
 |---|---|
 | `notebooks/Group10_EDA_Code.ipynb` | Deliverable 1: the exploratory analysis, with all cells executed |
-| `notebooks/Group10_Clustering_Code.ipynb` | Deliverable 2: the clustering analysis (in progress) |
+| `notebooks/Group10_EDA_Code_Corrected.ipynb` | Deliverable 1: corrected version of the EDA notebook |
+| `notebooks/Group10_Clustering_Code.ipynb` | Deliverable 2: the clustering analysis |
 | `notebooks/acdc_dataset.csv` | The original dataset from Moodle, separated by `;` |
 | `Discussion_Slides/Group10_EDA_Slides.pdf` | Deliverable 1: discussion slides (`.pptx` version in the same folder) |
 | `Group10_EDA_Bonus_Code/` | Bonus: interactive dashboard, with its own README and requirements |
+| `Group10_EDA_Bonus_Code_2/` | Bonus: two Deliverable 2 notebooks (financial impact and fuzzy clustering), with their own README and requirements |
 | `requirements.txt`, `environment.yml` | The notebook environment, for pip and for conda |
 
 The EDA notebook has six sections:
@@ -39,7 +41,7 @@ git clone https://github.com/MohamedTrikiSoftwareEngineer/DM_Group_10.git
 cd DM_Group_10
 ```
 
-Then create the environment with **one** of the two options below. Both use **Python 3.11** and install the same package versions.
+Then create the environment with one of the two options below. Both use Python 3.11 and install the same package versions.
 
 **Option 1: conda** (installs Python 3.11 for you)
 
@@ -64,7 +66,7 @@ pip install -r requirements.txt
 jupyter notebook notebooks/Group10_EDA_Code.ipynb
 ```
 
-The commands above open the EDA notebook. For Deliverable 2, open `notebooks/Group10_Clustering_Code.ipynb` in the same environment.
+The commands above open the EDA notebook. The corrected EDA notebook (`notebooks/Group10_EDA_Code_Corrected.ipynb`) runs the same way from the `notebooks` folder. For Deliverable 2, open `notebooks/Group10_Clustering_Code.ipynb` in the same environment. The two Deliverable 2 bonus notebooks run from `Group10_EDA_Bonus_Code_2/`, as explained in its README.
 
 **Data file:** the EDA notebook reads `acdc_dataset.csv` from its own folder. The repository already has it there. If you only downloaded the `.ipynb`, put the original `;`-separated CSV in the same folder, with that name.
 
@@ -86,4 +88,4 @@ Diogo Gaspar, Gustavo Carvalho and Mohamed Triki.
 
 **Mohamed** used Qoder for coding help (pandas operations and matplotlib formatting), building the dashboard, brainstorming exploratory customer hypotheses, proofreading and repository work.
 
-Overall, our contribution exceeded that of the AI tools. We used them to write code, check results and analyse large volumes of data faster, to structure our writing and to brainstorm. The group made the final decisions on what to explore, which conclusions to draw and what to include, and takes responsibility for the submitted work.
+Our contribution exceeded that of the AI tools. We used them to write code, check results and analyse large volumes of data faster, to structure our writing and to brainstorm. The group made the final decisions on what to explore, which conclusions to draw and what to include, and takes responsibility for the submitted work.
