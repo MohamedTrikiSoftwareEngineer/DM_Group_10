@@ -20,7 +20,7 @@ Amazing Creative Desk Coworking (ACDC) wants to segment its members. The project
 | `notebooks/acdc_dataset.csv` | The original dataset from Moodle, separated by `;` |
 | `Discussion_Slides/Group10_EDA_Slides.pdf` | Deliverable 1: discussion slides (`.pptx` version in the same folder) |
 | `Group10_EDA_Bonus_Code/` | Bonus: interactive dashboard, with its own README and requirements |
-| `Group10_EDA_Bonus_Code_2/` | Bonus: two Deliverable 2 notebooks (financial impact and fuzzy clustering), with their own README and requirements |
+| `Group10_EDA_Bonus_Code_2/` | Bonus: two Deliverable 2 notebooks (financial impact and fuzzy clustering) with their two-page PDF reports, README and requirements |
 | `requirements.txt`, `environment.yml` | The notebook environment, for pip and for conda |
 
 The EDA notebook has six sections:

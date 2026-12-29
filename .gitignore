@@ -46,6 +46,8 @@ site/
 *.pdf
 !Discussion_Slides/Group10_EDA_Slides.pdf
 !Report/Group10_Clustering_Report.pdf
+!Group10_EDA_Bonus_Code_2/Group10_Bonus_1_Financial_Impact_Modeling_Report.pdf
+!Group10_EDA_Bonus_Code_2/Group10_Bonus_2_Advanced_Clustering_Techniques_Report.pdf
 
 # Personal study notebooks, not part of any deliverable
 notebooks/Group10_EDA_Code Diogo.ipynb

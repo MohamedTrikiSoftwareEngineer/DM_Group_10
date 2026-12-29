@@ -8,6 +8,8 @@ This folder contains two bonus analyses for Deliverable 2. They are not part of 
 |---|---|
 | `Group10_Bonus_1_Financial_Impact_Modeling.ipynb` | Option 1: CLV estimates, ROI per segment, cost-benefit analysis, sensitivity and 12-month investment timeline. |
 | `Group10_Bonus_2_Fuzzy_Clustering.ipynb` | Option 2: fuzzy c-means with membership degrees, hard vs soft comparison, customer overlap and uncertainty for business recommendations. |
+| `Group10_Bonus_1_Financial_Impact_Modeling_Report.pdf` | Two-page report for Option 1: Financial Impact Modeling. |
+| `Group10_Bonus_2_Advanced_Clustering_Techniques_Report.pdf` | Two-page report for Option 2: Implementation and discussion of advanced clustering techniques. |
 | `bonus_members.csv` | Prepared member data: cleaned member variables, scaled features, final labels and the Section 10.2 UMAP coordinates exported from the main notebook. |
 | `requirements.txt` | Python packages needed to run the two notebooks. |
 
