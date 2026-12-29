@@ -66,3 +66,7 @@ checking_notebooks/
 .kilocode/
 
 notebooks/Group10_EDA_Code_Diogo.ipynb
+notebooks/arquivo/
+
+notebooks/DBSCAN.ipynb
+notebooks/K-means.ipynb
