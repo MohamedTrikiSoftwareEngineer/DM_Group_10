@@ -13,6 +13,7 @@ dependencies:
       - scikit-learn==1.8.0
       - umap-learn==0.6.1
       - minisom==2.3.6
+      - kmedoids==0.5.5
       - matplotlib==3.10.8
       - seaborn==0.13.2
       - jupyter==1.1.1
