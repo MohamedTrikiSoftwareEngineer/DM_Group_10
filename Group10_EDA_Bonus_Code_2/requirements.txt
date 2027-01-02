@@ -1,8 +1,9 @@
-# Packages needed by the two bonus notebooks (same pinned versions as the main project).
+# Packages needed by the two bonus notebooks (same versions as the main project). Use Python 3.14.
 numpy==2.3.5
 pandas==2.3.3
 scikit-learn==1.8.0
-matplotlib==3.10.0
+matplotlib==3.10.8
 seaborn==0.13.2
 jupyter==1.1.1
 notebook==7.6.3
+ipykernel==7.4.0

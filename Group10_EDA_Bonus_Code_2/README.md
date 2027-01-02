@@ -1,43 +1,47 @@
 # Group 10 - Bonus Code 2 (Deliverable 2)
 
-Data Mining, NOVA IMS, 2026-27. Bonus submission for Deliverable 2.
-
-This folder contains two bonus analyses for Deliverable 2. They are not part of the main notebook `notebooks/Group10_Clustering_Code.ipynb`.
+Two bonus analyses for Deliverable 2. Both use the seven final segments of the main notebook (`notebooks/Group10_Clustering_Code.ipynb`, Section 6.3).
 
 | File | Content |
 |---|---|
-| `Group10_Bonus_1_Financial_Impact_Modeling.ipynb` | Option 1: CLV estimates, ROI per segment, cost-benefit analysis, sensitivity and 12-month investment timeline. |
-| `Group10_Bonus_2_Fuzzy_Clustering.ipynb` | Option 2: fuzzy c-means with membership degrees, hard vs soft comparison, customer overlap and uncertainty for business recommendations. |
-| `Group10_Bonus_1_Financial_Impact_Modeling_Report.pdf` | Two-page report for Option 1: Financial Impact Modeling. |
-| `Group10_Bonus_2_Advanced_Clustering_Techniques_Report.pdf` | Two-page report for Option 2: Implementation and discussion of advanced clustering techniques. |
-| `bonus_members.csv` | Prepared member data: cleaned member variables, scaled features, final labels and the Section 10.2 UMAP coordinates exported from the main notebook. |
-| `requirements.txt` | Python packages needed to run the two notebooks. |
+| `Group10_Bonus_1_Financial_Impact_Modeling.ipynb` | Option 1: how many members leave in one year, 12-month CLV, ROI of one action per segment, sensitivity and investment timeline |
+| `Group10_Bonus_1_Financial_Impact_Modeling_Report.pdf` | Two-page report of Option 1 |
+| `Group10_Bonus_2_Fuzzy_Clustering.ipynb` | Option 2: fuzzy c-means, comparison with the hard segments, overlap between segments and uncertainty in the recommendations |
+| `Group10_Bonus_2_Advanced_Clustering_Techniques_Report.pdf` | Two-page report of Option 2 |
+| `bonus_members.csv` | One row per member, exported from the main notebook |
+| `requirements.txt` | Python packages of the two notebooks |
+
+The `.html` files with the same names are the source of the two PDF reports.
+
+## Main results
+
+**Option 1.** Only 2,242 of the 13,061 members in the segments are still active, and only they enter the model. Their 12-month CLV is 5.09M EUR, and 0.67M EUR more is at risk because of members who leave. We recommend four actions in two stages: S2 and S3 in January, and S7 and the private offices that come often in April, only if the exits are as high as in 2023. With the exits of 2023 they cost 23,036 EUR and give a net benefit of 16,388 EUR (ROI of 71%). With the exits of 2022 we stop after the first stage, with 3,312 EUR. The costs, the margin of 60% and the 10% of members kept are planning assumptions.
+
+**Option 2.** Fuzzy c-means (`c = 7`, `m = 2`) keeps 98.4% of the members in the same segment. 79% of the members have a clear segment, 13% are also close to another segment and 7% are not typical of their segment. Most of the overlap is around S3, and the private offices that come often are a group of their own.
 
 ## Data
 
-`bonus_members.csv` has 13,061 rows, one per clustered member of the main notebook (`notebooks/Group10_Clustering_Code.ipynb`), with:
+`bonus_members.csv` has 13,061 rows, one per member of the final segmentation:
 
-- original variables used in the analysis (`monthly_value`, `lifetime_value`, `attendance_rate`, ...);
-- scaled features `z_membership_months`, `z_monthly_value`, `z_attendance_rate`, `z_usage_revenue`, `z_days_since_last_visit` (the main notebook's `X`);
-- final labels `value_cluster` (Value DBSCAN, Section 7.1) and `behaviour_cluster` (Behaviour HDBSCAN, Section 8.2), plus `behaviour_probability`;
-- `umap_1`, `umap_2`: 2D UMAP coordinates of the Behaviour features (Section 10.2, `n_neighbors = 15`, `min_dist = 0.1`, `random_state = 42`), used only for plots.
+- **Member data after the cleaning**: dates, plan, tenure, monthly spend, value to date, attendance rate, usage revenue, recency and meeting-room hours.
+- **`segment`**: final segment, from 1 to 7.
+- **`office_profile`**: "Come little" or "Come often", only for the private offices (Section 6.3.5).
+- **`z_...`**: the five scaled features that joined the two perspectives (Section 6.3.2). `z_monthly_value` is the monthly spend without the extras.
 
-The file was exported from the main notebook so the bonus notebooks run independently. The main notebook is unchanged.
+To create the file again, run the main notebook until Section 6.3.6 and then:
+
+```python
+columns = ["member_id", "membership_start", "membership_end", "is_active", "plan_tier", "membership_months", "monthly_value", "lifetime_value",
+           "attendance_rate", "usage_revenue", "days_since_last_visit", "meeting_room_hours", "segment"]
+bonus = df[columns].join(data_once.add_prefix("z_").round(6)).assign(office_profile=office_profile)
+bonus.to_csv("../Group10_EDA_Bonus_Code_2/bonus_members.csv", index=False)
+```
 
 ## How to run
 
-Use the same environment as the main project (Python 3.11). To install only what the bonus notebooks need:
+Each notebook only needs `bonus_members.csv` in the same folder. They take less than one minute.
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook Group10_Bonus_1_Financial_Impact_Modeling.ipynb
-jupyter notebook Group10_Bonus_2_Fuzzy_Clustering.ipynb
+jupyter notebook
 ```
-
-Run the notebooks from this folder so that `pd.read_csv("bonus_members.csv")` finds the data file. Both notebooks are executed with outputs saved.
-
-## Summary
-
-Option 1 (Financial Impact Modeling) estimates 12-month CLV, ROI per segment, sensitivity and a quarterly and monthly timeline. In the base case, the programme costs about 230,000 EUR, brings a gross gain of about 652,000 EUR and gives a net benefit of about 422,000 EUR (ROI 184%, payback in month 5). Costs and lifts are planning assumptions.
-
-Option 2 (Fuzzy Clustering Implementation) runs fuzzy c-means on the Behaviour features (`c = 6`, `m = 2`). It gives FPC 0.641 and 97.3% agreement with HDBSCAN on clustered members (ARI 0.936). About 11.1% of members are uncertain, and the strong overlaps sit on four segment boundaries. Fuzzy c-means on the Value features (`c = 2`) does not recover the small premium group (ARI 0.010).
