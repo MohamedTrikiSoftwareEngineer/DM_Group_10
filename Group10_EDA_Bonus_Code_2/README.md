@@ -11,8 +11,6 @@ Two bonus analyses for Deliverable 2. Both use the seven final segments of the m
 | `bonus_members.csv` | One row per member, exported from the main notebook |
 | `requirements.txt` | Python packages of the two notebooks |
 
-The `.html` files with the same names are the source of the two PDF reports.
-
 ## Main results
 
 **Option 1.** Only 2,242 of the 13,061 members in the segments are still active, and only they enter the model. Their 12-month CLV is 5.09M EUR, and 0.67M EUR more is at risk because of members who leave. We recommend four actions in two stages: S2 and S3 in January, and S7 and the private offices that come often in April, only if the exits are as high as in 2023. With the exits of 2023 they cost 23,036 EUR and give a net benefit of 16,388 EUR (ROI of 71%). With the exits of 2022 we stop after the first stage, with 3,312 EUR. The costs, the margin of 60% and the 10% of members kept are planning assumptions.

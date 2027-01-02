@@ -52,8 +52,9 @@ notebooks/Group10_EDA_Code Diogo.ipynb
 notebooks/Personal_exploration.ipynb
 notebooks/Group10_Clustering_Code_Diogo.ipynb
 
-# Report source, kept local for now
+# Report sources, kept local for now
 Report/Group10_Clustering_Report.html
+Group10_EDA_Bonus_Code_2/*.html
 
 # OS noise
 .DS_Store
